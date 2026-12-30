@@ -1,0 +1,12 @@
+# Type checking only. The script itself has no dependencies.
+#   python3 -m venv .venv
+#   .venv/bin/pip install --group dev
+#   .venv/bin/mypy
+
+[dependency-groups]
+dev = ["mypy"]
+
+[tool.mypy]
+files = ["howgood_apply.py"]
+python_version = "3.10"
+strict = true
